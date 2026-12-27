@@ -11,6 +11,10 @@ Features list **Access:** — how to actually reach the content in-game.
 
 Saves from 0.500, 0.510 and 1.0 keep working.
 
+### Fixes
+
+- **Quartermaster Kailin's horse gift can no longer lock the conversation.** If you had no horse with you, his offer to train one could not be closed. You can now turn him down, and he will offer again next time. Al-Aziz's rune horses can now be trained too.
+
 ---
 
 ## [1.0]

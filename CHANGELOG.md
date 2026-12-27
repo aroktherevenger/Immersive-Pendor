@@ -15,6 +15,8 @@ Saves from 0.500, 0.510 and 1.0 keep working.
 
 - **Quartermaster Kailin's horse gift can no longer lock the conversation.** If you had no horse with you, his offer to train one could not be closed. You can now turn him down, and he will offer again next time. Al-Aziz's rune horses can now be trained too.
 
+- **The highest bet you can place on yourself in a tournament is now 2,000 denars, down from 2,500.** The odds are unchanged.
+
 ---
 
 ## [1.0]

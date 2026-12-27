@@ -17,6 +17,10 @@ Saves from 0.500, 0.510 and 1.0 keep working.
 
 - **The highest bet you can place on yourself in a tournament is now 2,000 denars, down from 2,500.** The odds are unchanged.
 
+- **Riders in tournaments no longer fight with bare hands.** With "use your own gear" on, a fighter given a horse could be holding a weapon that only works on foot, such as the Silvermist Rangers' war bow, and never draw his sword. He now uses a weapon that works on horseback, and is lent a practice sword if he has none.
+
+- **Your men no longer walk away from a charge.** In field battles, a rider who lost his horse, or an archer who ran out of arrows, was moved to the infantry at once. If only his group was charging, he turned round and left. He now keeps fighting until you give his group a new order, then joins the infantry as before. The archer change also covers village fights and sieges.
+
 ---
 
 ## [1.0]

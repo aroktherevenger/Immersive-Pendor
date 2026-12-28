@@ -23,7 +23,11 @@ Saves from 0.500, 0.510 and 1.0 keep working.
 
 - **Beating the Snowcat Raiders with Ansen now counts.** When you met the band on the map, the game did not notice that Ansen was with you: it said he was not there, and a new band appeared after every win. If your quest is stuck, meet the next band with Ansen in your party and beat it. Sir Roland's fight with the priestess had the same fault: a win without him counted, and you were not told that he was missing.
 
-- **In tournaments you now fight in the armour you are wearing.** With "use your own gear" on, spare armour in your inventory was put on instead of your equipped pieces. Duels and the spar while enlisted had the same fault, and so did companions. Your weapons now also keep their quality in these fights, such as balanced or masterwork. Armour still counts as the plain version there, so a lordly armour protects like an ordinary one; that is not fixed yet.
+- **In tournaments you now fight in the armour you are wearing.** With "use your own gear" on, spare armour in your inventory was put on instead of your equipped pieces. Duels and the spar while enlisted had the same fault, and so did companions. Everything you wear also keeps its quality in these fights: a lordly armour or a masterwork sword used to count as a plain one.
+
+- **Sir Rayne can still finish the Falcon quests as your vassal.** If you gave him a fief, there was no way to ask him to stand for Ansen, to dub him, or to refound the Order, and both quests stopped for good. You can now talk to him about it as a lord, and a feast he hosts no longer upsets his quest. **Access:** meet Sir Rayne and talk to him, with Ansen in your party for Ansen's quest; the vigil itself starts by talking to Ansen on the party screen.
+
+- **The Imperial centurion's inspection now has a third choice when you are short of money.** With under 700 denars you could not bribe him and had only two choices. You can now show him your empty purse and lose an hour.
 
 ---
 

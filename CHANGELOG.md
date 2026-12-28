@@ -7,6 +7,12 @@ Features list **Access:** — how to actually reach the content in-game.
 
 ---
 
+## [1.020]
+
+Saves from 0.500, 0.510, 1.0 and 1.010 keep working.
+
+---
+
 ## [1.010]
 
 Saves from 0.500, 0.510 and 1.0 keep working.

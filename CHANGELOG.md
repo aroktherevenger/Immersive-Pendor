@@ -21,6 +21,10 @@ Saves from 0.500, 0.510 and 1.0 keep working.
 
 - **Your men no longer walk away from a charge.** In field battles, a rider who lost his horse, or an archer who ran out of arrows, was moved to the infantry at once. If only his group was charging, he turned round and left. He now keeps fighting until you give his group a new order, then joins the infantry as before. The archer change also covers village fights and sieges.
 
+- **Beating the Snowcat Raiders with Ansen now counts.** When you met the band on the map, the game did not notice that Ansen was with you: it said he was not there, and a new band appeared after every win. If your quest is stuck, meet the next band with Ansen in your party and beat it. Sir Roland's fight with the priestess had the same fault: a win without him counted, and you were not told that he was missing.
+
+- **In tournaments you now fight in the armour you are wearing.** With "use your own gear" on, spare armour in your inventory was put on instead of your equipped pieces. Duels and the spar while enlisted had the same fault, and so did companions. Your weapons now also keep their quality in these fights, such as balanced or masterwork. Armour still counts as the plain version there, so a lordly armour protects like an ordinary one; that is not fixed yet.
+
 ---
 
 ## [1.0]

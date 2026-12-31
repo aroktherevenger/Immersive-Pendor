@@ -39,6 +39,12 @@ Saves from 0.500, 0.510, 1.0 and 1.010 keep working.
 
 - **Lords, ladies and village elders have new work for you sooner.** After a finished or refused task the wait is at most 12 hours instead of 36, and they now tell you to ask again tomorrow. (Tweak 14b)
 
+- **Scorpion Assassins no longer ambush their own at night.** A member in good standing, or a friend of the order (relation 20 or more), is let through in towns and villages, and a line in the log says so. A stranger wearing the order's full armour gets past two times in three. If a guild master asked you to clear that town at night, ordinary bandits take their place so you can still finish the job. (Tweak 10z)
+
+- **Alexios of Melitine works at least twice as fast.** A piece that took 40 days now takes 20, and down to 12 the better your relation with your Order is. The price of his speed-up falls with the time. A job already running keeps its days. *Access:* as Grandmaster, talk to him in your Order's stronghold. (Tweak 2b)
+
+- **Books say what they teach.** The seven reading books and the three Noldor books show their exact reward, such as "+1 Tactics when you finish it".
+
 - **Tidier Camp and Reports menus.** "Resume travelling." comes first in both. The settings (POP options, formations and AI, tournament gear, decapitations) are now together under Camp → "Options." Reports are grouped and have shorter names.
 
 - **Lords no longer send a ruler on errands.** If you lead your own kingdom, lords of other kingdoms stop asking you to carry letters, collect taxes, raise recruits, hunt fugitives or bring back runaway serfs. You are still asked for what suits a ruler, such as destroying a bandit lair, freeing a captive relative or clearing bandits from a village. If a lord has nothing fitting, he says so.

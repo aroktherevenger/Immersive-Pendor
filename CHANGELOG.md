@@ -23,6 +23,10 @@ Saves from 0.500, 0.510, 1.0 and 1.010 keep working.
 
 - **Buying a captive lord out of a friendly dungeon now costs more than he pays for his freedom.** It was 4,000 denars for a lord and 8,000 for a king, so you could buy a king and ransom him at a large profit. The price is now 25% above his own ransom, and at least 4,000: about 33,500 for a king.
 
+- **Enterprises now earn by the town's prosperity and your own Trade skill.** A prosperous town pays up to 50% more, a poor one up to 40% less, and an ordinary town about the same as before. Each level of your own Trade skill adds 1%. Only a profit changes; a loss stays as it was. Enterprises you already own follow the new rule at once, so one in a poor town will pay less. *Access:* the guild master's estimate before you buy, your master craftsman's accounts, and the enterprise report all show it. See [NEW_MECHANICS.md](NEW_MECHANICS.md#what-your-enterprises-earn).
+
+- **The enterprise report no longer shows income that isn't paid.** An enterprise that isn't open yet, or is sequestered because its town is at war with your kingdom, now says so.
+
 ---
 
 ## [1.010]

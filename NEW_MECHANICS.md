@@ -117,6 +117,23 @@ When you choose **"Order your troops to attack without you."**, three party skil
 - Leadership, First Aid, Looting, Engineer and Persuasion don't change autoresolve. Looting already works the same after both kinds of battle.
 - When you fight the battle yourself, the skills work as before.
 
+## What your enterprises earn
+
+*Added in 1.020.* An enterprise's weekly profit depends on the prosperity of its town and on your own Trade skill (a companion's doesn't count).
+
+| Town prosperity | 0 | 60 | 160 | 240 | 360 and up |
+|---|---|---|---|---|---|
+| Profit | −40% | −25% | no change | +20% | +50% |
+
+- Most towns start between 110 and 230.
+- Each level of your Trade skill adds 1%.
+- A loss is never made bigger or smaller.
+- Goods you keep in the warehouse are not sold, so they get no bonus and no cut.
+
+**Raising a town's prosperity:** improve it with buildings if it is yours, keep caravans coming (see [trade agreements](#trade-agreements-between-kingdoms)) and don't let it run short of goods. Without buildings, a town settles at 200 or less, which is +10%.
+
+**Where to see it:** the enterprise report (Reports → "View location income report." → "View enterprise report...") shows each town's percentage. The guild master and your master craftsman tell you too.
+
 ## Run faster in towns (Left Alt)
 
 Hold **Left Alt** while you walk on foot and you run at 166% of your normal speed. Let go and you are back to normal.

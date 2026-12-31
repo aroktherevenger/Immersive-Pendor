@@ -134,6 +134,20 @@ When you choose **"Order your troops to attack without you."**, three party skil
 
 **Where to see it:** the enterprise report (Reports → "View location income report." → "View enterprise report...") shows each town's percentage. The guild master and your master craftsman tell you too.
 
+## Winning over a captive lord
+
+*Shown in the talk since 1.020.* A captive lord joins you if you have been crowned and your relation with him reaches the number he needs. Until then, ask him "Would you serve me?": once you are crowned, he tells you both numbers. The number he needs starts at 15, then:
+
+| What | Changes the number by |
+|---|---|
+| Campaign difficulty | +10 on the hardest setting, +5 on the middle one, 0 on the easiest |
+| He is one of the leading lords of his realm | +10 |
+| His realm's lands | +1 per castle, +2 per town |
+| Your realm's lands | −1 per castle (5 count), −2 per town (3 count) |
+| Your own Persuasion | −1 per level |
+
+To win him over, raise your relation with him (setting him free helps), improve Persuasion, or take castles and towns. Lands his king loses count too. Kings and claimants never join this way.
+
 ## Run faster in towns (Left Alt)
 
 Hold **Left Alt** while you walk on foot and you run at 166% of your normal speed. Let go and you are back to normal.

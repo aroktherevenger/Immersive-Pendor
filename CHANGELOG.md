@@ -27,6 +27,12 @@ Saves from 0.500, 0.510, 1.0 and 1.010 keep working.
 
 - **The enterprise report no longer shows income that isn't paid.** An enterprise that isn't open yet, or is sequestered because its town is at war with your kingdom, now says so.
 
+- **You can ask a captive lord whether he would serve you.** Before, he offered his oath only when a hidden sum allowed it, and said nothing otherwise. He now gives his main reason for refusing and, once you are crowned, the relation he needs and the relation you have. *Access:* talk to him on the party screen → "Are you interested in your freedom?" → "Would you serve me?" How the number is worked out is in [NEW_MECHANICS.md](NEW_MECHANICS.md#winning-over-a-captive-lord).
+
+- **A friend of a town's or castle's lord may visit the prisoners there.** With relation 20 or more, the prison guard lets you in. Otherwise he tells you whose friendship you need; the bribe still works.
+
+- **Lords no longer send a ruler on errands.** If you lead your own kingdom, lords of other kingdoms stop asking you to carry letters, collect taxes, raise recruits, hunt fugitives or bring back runaway serfs. You are still asked for what suits a ruler, such as destroying a bandit lair, freeing a captive relative or clearing bandits from a village. If a lord has nothing fitting, he says so.
+
 ---
 
 ## [1.010]

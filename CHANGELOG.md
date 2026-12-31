@@ -19,6 +19,10 @@ Saves from 0.500, 0.510, 1.0 and 1.010 keep working.
 
 - **In a castle prison break, a lord you tell to stay out of the fight now stays out.** He used to join in, and was still a prisoner after you won.
 
+### Changes
+
+- **Buying a captive lord out of a friendly dungeon now costs more than he pays for his freedom.** It was 4,000 denars for a lord and 8,000 for a king, so you could buy a king and ransom him at a large profit. The price is now 25% above his own ransom, and at least 4,000: about 33,500 for a king.
+
 ---
 
 ## [1.010]

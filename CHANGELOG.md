@@ -11,6 +11,14 @@ Features list **Access:** — how to actually reach the content in-game.
 
 Saves from 0.500, 0.510, 1.0 and 1.010 keep working.
 
+### Fixes
+
+- **A king you pay for peace now makes peace.** If you ruled your own kingdom but had lost all your fiefs, he took the gold and the war went on.
+
+- **A lord you buy out of a dungeon can't be sold to you twice.** He stayed in his cell and was offered again for the full price. If you had a quest to rescue him, setting him free now completes it.
+
+- **In a castle prison break, a lord you tell to stay out of the fight now stays out.** He used to join in, and was still a prisoner after you won.
+
 ---
 
 ## [1.010]

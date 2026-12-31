@@ -665,7 +665,7 @@ Multi-stage personal storylines drawn from each companion's backstory.
 - Send troops to any owned walled fief remotely *(Tweak 13l)*.
 - Manage a village's garrison directly *(Tweak 13q)*.
 - Invest in villages for prosperity growth *(Tweak 12p)*.
-- Better enterprise production rates *(Tweak 12d)*; merchant wealth scales with prosperity *(Tweak 12g)*; cheaper tavern wine *(Tweak 12i)*.
+- Merchant wealth scales with prosperity *(Tweak 12g)*; cheaper tavern wine *(Tweak 12i)*.
 - Garrison sheriff/cleric refill cycle. *(GarrisonCycle)*
 
 **Troops, recruitment & orders**

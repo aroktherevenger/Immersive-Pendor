@@ -119,7 +119,7 @@ When you choose **"Order your troops to attack without you."**, three party skil
 
 ## What your enterprises earn
 
-*Added in 1.020.* An enterprise's weekly profit depends on the prosperity of its town and on your own Trade skill (a companion's doesn't count).
+*Added in 1.1.0.* An enterprise's weekly profit depends on the prosperity of its town and on your own Trade skill (a companion's doesn't count).
 
 | Town prosperity | 0 | 60 | 160 | 240 | 360 and up |
 |---|---|---|---|---|---|
@@ -132,11 +132,11 @@ When you choose **"Order your troops to attack without you."**, three party skil
 
 **Raising a town's prosperity:** improve it with buildings if it is yours, keep caravans coming (see [trade agreements](#trade-agreements-between-kingdoms)) and don't let it run short of goods. Without buildings, a town settles at 200 or less, which is +10%.
 
-**Where to see it:** the enterprise report (Reports → "View location income report." → "View enterprise report...") shows each town's percentage. The guild master and your master craftsman tell you too.
+**Where to see it:** the enterprise report (Reports → "Income from your lands and enterprises." → "View enterprise report...") shows each town's percentage. The guild master and your master craftsman tell you too.
 
 ## Winning over a captive lord
 
-*Shown in the talk since 1.020.* A captive lord joins you if you have been crowned and your relation with him reaches the number he needs. Until then, ask him "Would you serve me?": once you are crowned, he tells you both numbers. The number he needs starts at 15, then:
+*Shown in the talk since 1.1.0.* A captive lord joins you if you have been crowned and your relation with him reaches the number he needs. Until then, ask him "Would you serve me?": once you are crowned, he tells you both numbers. The number he needs starts at 15, then:
 
 | What | Changes the number by |
 |---|---|

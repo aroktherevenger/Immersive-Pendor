@@ -7,7 +7,7 @@ Features list **Access:** — how to actually reach the content in-game.
 
 ---
 
-## [1.020]
+## [1.1.0]
 
 Saves from 0.500, 0.510, 1.0 and 1.010 keep working.
 
@@ -30,6 +30,16 @@ Saves from 0.500, 0.510, 1.0 and 1.010 keep working.
 - **You can ask a captive lord whether he would serve you.** Before, he offered his oath only when a hidden sum allowed it, and said nothing otherwise. He now gives his main reason for refusing and, once you are crowned, the relation he needs and the relation you have. *Access:* talk to him on the party screen → "Are you interested in your freedom?" → "Would you serve me?" How the number is worked out is in [NEW_MECHANICS.md](NEW_MECHANICS.md#winning-over-a-captive-lord).
 
 - **A friend of a town's or castle's lord may visit the prisoners there.** With relation 20 or more, the prison guard lets you in. Otherwise he tells you whose friendship you need; the bribe still works.
+
+- **A captured town or castle now pays you from its strongroom.** The capture page names the sum and you get it at once: more for a town, a prosperous place or a rich former lord, who loses his part. At the start of a campaign that is about 5,000 denars for a town and 2,500 for a castle. If you fight for a realm someone else leads, half goes to him. The strongroom takes 60 days to refill, so retaking the same place soon pays little.
+
+- **Refugees gather at the gates of a town or castle you take.** Feed them, arm some of them for the garrison, send them on with bread, or turn them away. What comes of it shows three weeks later. *Access:* be lord of a place you took in the last 30 days, open its menu → "Manage this castle (refugees at the gates)."
+
+- **Ladies wear their realm's colours.** Red in Sarleon, blue in Ravenstern, brown and tan among the D'Shar, green in Fierdsvain, gold in the Empire. Before, most of them wore another realm's colours. Existing saves change within a few hours of game time, and a lady whose house changes sides changes her dress. Your own wife keeps hers.
+
+- **Lords, ladies and village elders have new work for you sooner.** After a finished or refused task the wait is at most 12 hours instead of 36, and they now tell you to ask again tomorrow. (Tweak 14b)
+
+- **Tidier Camp and Reports menus.** "Resume travelling." comes first in both. The settings (POP options, formations and AI, tournament gear, decapitations) are now together under Camp → "Options." Reports are grouped and have shorter names.
 
 - **Lords no longer send a ruler on errands.** If you lead your own kingdom, lords of other kingdoms stop asking you to carry letters, collect taxes, raise recruits, hunt fugitives or bring back runaway serfs. You are still asked for what suits a ruler, such as destroying a bandit lair, freeing a captive relative or clearing bandits from a village. If a lord has nothing fitting, he says so.
 
